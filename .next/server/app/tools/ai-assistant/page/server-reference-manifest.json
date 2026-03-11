@@ -1,0 +1,16 @@
+{
+  "node": {
+    "606d0dde7a23e5df2ce23bd3c30778f083d029c08b": {
+      "workers": {
+        "app/tools/ai-assistant/page": {
+          "moduleId": "[project]/.next-internal/server/app/tools/ai-assistant/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/tools/ai-assistant/page": "action-browser"
+      }
+    }
+  },
+  "edge": {}
+}

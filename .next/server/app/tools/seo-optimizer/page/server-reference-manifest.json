@@ -1,0 +1,16 @@
+{
+  "node": {
+    "604e18389248ac874926ddf8161bc1d094a64c1c33": {
+      "workers": {
+        "app/tools/seo-optimizer/page": {
+          "moduleId": "[project]/.next-internal/server/app/tools/seo-optimizer/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/tools/seo-optimizer/page": "action-browser"
+      }
+    }
+  },
+  "edge": {}
+}
