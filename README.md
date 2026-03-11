@@ -21,11 +21,23 @@ If you need to sign out of your current sessions in the terminal:
 
 ### Switching to a Different GitHub Account (thibantech)
 
-1. **Change the remote URL:**
+If you get a **403 Forbidden** error when pushing, it means your terminal is still using your old account credentials. Follow these steps:
+
+1. **Log out of the current account:**
+   ```bash
+   gh auth logout
+   ```
+2. **Log in to the new account (thibantech):**
+   ```bash
+   gh auth login
+   ```
+   *Follow the prompts to authenticate via your browser or a code.*
+
+3. **Change the remote URL:**
    ```bash
    git remote set-url origin https://github.com/thibantech/kasiplek-website.git
    ```
-2. **Push your code:**
+4. **Push your code:**
    ```bash
    git add .
    git commit -m "Initial commit to thibantech account"

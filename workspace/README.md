@@ -22,8 +22,6 @@ If you need to sign out of your current sessions in the terminal:
    ```bash
    git remote set-url origin https://github.com/thibantech/kasiplek-website.git
    ```
-   *(Note: Ensure you have created the repository `kasiplek-website` on the thibantech GitHub account first.)*
-
 2. **Push your code:**
    ```bash
    git add .
